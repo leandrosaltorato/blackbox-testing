@@ -1,0 +1,271 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-08-05T14:37:38.711Z",
+  "__export_source": "backend-aula",
+  "resources": [
+    {
+      "_id": "wrk_backend",
+      "_type": "workspace",
+      "name": "Backend Aula"
+    },
+    {
+      "_id": "fld_api",
+      "_type": "request_group",
+      "parentId": "wrk_backend",
+      "name": "api"
+    },
+    {
+      "_id": "fld_User",
+      "_type": "request_group",
+      "parentId": "fld_api",
+      "name": "User"
+    },
+    {
+      "_id": "req_User_GET_ALL",
+      "_type": "request",
+      "parentId": "fld_User",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Listar",
+      "method": "GET",
+      "url": "http://localhost:3000/user/listar"
+    },
+    {
+      "_id": "req_User_GET_ID",
+      "_type": "request",
+      "parentId": "fld_User",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Buscar",
+      "method": "GET",
+      "url": "http://localhost:3000/user/buscar/:id"
+    },
+    {
+      "_id": "req_User_POST",
+      "_type": "request",
+      "parentId": "fld_User",
+      "name": "Cadastrar",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "method": "POST",
+      "url": "http://localhost:3000/user/cadastrar",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"name\": \"string\",\n  \"email\": \"string\"\n}"
+      }
+    },
+    {
+      "_id": "req_User_PUT",
+      "_type": "request",
+      "parentId": "fld_User",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Atualizar",
+      "method": "PUT",
+      "url": "http://localhost:3000/user/atualizar/:id",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"name\": \"string\",\n  \"email\": \"string\"\n}"
+      }
+    },
+    {
+      "_id": "req_User_DELETE",
+      "_type": "request",
+      "parentId": "fld_User",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Excluir",
+      "method": "DELETE",
+      "url": "http://localhost:3000/user/excluir/:id"
+    },
+    {
+      "_id": "fld_Book",
+      "_type": "request_group",
+      "parentId": "fld_api",
+      "name": "Book"
+    },
+    {
+      "_id": "req_Book_GET_ALL",
+      "_type": "request",
+      "parentId": "fld_Book",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Listar",
+      "method": "GET",
+      "url": "http://localhost:3000/book/listar"
+    },
+    {
+      "_id": "req_Book_GET_ID",
+      "_type": "request",
+      "parentId": "fld_Book",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Buscar",
+      "method": "GET",
+      "url": "http://localhost:3000/book/buscar/:id"
+    },
+    {
+      "_id": "req_Book_POST",
+      "_type": "request",
+      "parentId": "fld_Book",
+      "name": "Cadastrar",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "method": "POST",
+      "url": "http://localhost:3000/book/cadastrar",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"title\": \"string\",\n  \"author\": \"string\",\n  \"quantity\": 0\n}"
+      }
+    },
+    {
+      "_id": "req_Book_PUT",
+      "_type": "request",
+      "parentId": "fld_Book",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Atualizar",
+      "method": "PUT",
+      "url": "http://localhost:3000/book/atualizar/:id",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"title\": \"string\",\n  \"author\": \"string\",\n  \"quantity\": 0\n}"
+      }
+    },
+    {
+      "_id": "req_Book_DELETE",
+      "_type": "request",
+      "parentId": "fld_Book",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Excluir",
+      "method": "DELETE",
+      "url": "http://localhost:3000/book/excluir/:id"
+    },
+    {
+      "_id": "fld_Loan",
+      "_type": "request_group",
+      "parentId": "fld_api",
+      "name": "Loan"
+    },
+    {
+      "_id": "req_Loan_GET_ALL",
+      "_type": "request",
+      "parentId": "fld_Loan",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Listar",
+      "method": "GET",
+      "url": "http://localhost:3000/loan/listar"
+    },
+    {
+      "_id": "req_Loan_GET_ID",
+      "_type": "request",
+      "parentId": "fld_Loan",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Buscar",
+      "method": "GET",
+      "url": "http://localhost:3000/loan/buscar/:id"
+    },
+    {
+      "_id": "req_Loan_POST",
+      "_type": "request",
+      "parentId": "fld_Loan",
+      "name": "Cadastrar",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "method": "POST",
+      "url": "http://localhost:3000/loan/cadastrar",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"userId\": 0,\n  \"bookId\": 0,\n  \"loanDate\": \"2026-08-05T14:37:38.702Z\",\n  \"returnDate\": \"2026-08-05T14:37:38.711Z\"\n}"
+      }
+    },
+    {
+      "_id": "req_Loan_PUT",
+      "_type": "request",
+      "parentId": "fld_Loan",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Atualizar",
+      "method": "PUT",
+      "url": "http://localhost:3000/loan/atualizar/:id",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"userId\": 0,\n  \"bookId\": 0,\n  \"loanDate\": \"2026-08-05T14:37:38.702Z\",\n  \"returnDate\": \"2026-08-05T14:37:38.711Z\"\n}"
+      }
+    },
+    {
+      "_id": "req_Loan_DELETE",
+      "_type": "request",
+      "parentId": "fld_Loan",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Excluir",
+      "method": "DELETE",
+      "url": "http://localhost:3000/loan/excluir/:id"
+    }
+  ]
+}
