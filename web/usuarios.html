@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Usuários - Biblioteca</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <aside class="sidebar">
+      <div class="logo">
+        <span>Biblioteca</span>
+      </div>
+
+      <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="livros.html">Livros</a>
+        <a href="usuarios.html" class="ativo">Usuários</a>
+        <a href="emprestimos.html">Empréstimos</a>
+      </nav>
+    </aside>
+
+    <main class="conteudo">
+      <header class="topbar">
+        <div>
+          <h1>Usuários</h1>
+          <p>Gerencie os usuários da biblioteca</p>
+        </div>
+
+        <div class="perfil">
+          <div class="avatar">A</div>
+
+          <div>
+            <strong>Administrador</strong>
+            <small>Bibliotecário</small>
+          </div>
+        </div>
+      </header>
+
+      <section class="cards-dashboard">
+        <div class="dashboard-card">
+          <div class="card-icon azul">
+            <span>US</span>
+          </div>
+
+          <div>
+            <span>Total de usuários</span>
+            <strong id="totalUsuarios">0</strong>
+          </div>
+        </div>
+
+        <div class="dashboard-card">
+          <div class="card-icon verde">
+            <span>AT</span>
+          </div>
+
+          <div>
+            <span>Usuários cadastrados</span>
+            <strong id="usuariosCadastrados">0</strong>
+          </div>
+        </div>
+
+        <div class="dashboard-card">
+          <div class="card-icon amarelo">
+            <span>EM</span>
+          </div>
+
+          <div>
+            <span>Empréstimos ativos</span>
+            <strong id="emprestimosAtivos">0</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="formulario">
+        <div class="painel-header">
+          <div>
+            <h2>Novo usuário</h2>
+            <p>Cadastre um novo usuário no sistema</p>
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div>
+            <label for="nome"> Nome </label>
+
+            <input type="text" id="nome" placeholder="Digite o nome completo" />
+          </div>
+
+          <div>
+            <label for="email"> E-mail </label>
+
+            <input type="email" id="email" placeholder="Digite o e-mail" />
+          </div>
+        </div>
+
+        <button id="btnCadastrar">Cadastrar usuário</button>
+
+        <div id="erro" class="erro"></div>
+
+        <div id="sucesso" class="sucesso"></div>
+      </section>
+
+      <section class="painel">
+        <div class="painel-header">
+          <div>
+            <h2>Usuários cadastrados</h2>
+            <p>Consulte os usuários registrados</p>
+          </div>
+
+          <button id="btnAtualizar" class="btn-secundario">Atualizar</button>
+        </div>
+
+        <div class="filtros">
+          <input
+            type="text"
+            id="pesquisa"
+            placeholder="Pesquisar por nome ou e-mail..."
+          />
+        </div>
+
+        <div class="tabela-container">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>E-mail</th>
+              </tr>
+            </thead>
+
+            <tbody id="listaUsuarios">
+              <tr>
+                <td colspan="3">Carregando usuários...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="usuarios.js"></script>
+  </body>
+</html>

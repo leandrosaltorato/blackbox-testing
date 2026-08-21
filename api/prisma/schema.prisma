@@ -1,0 +1,43 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+model User {
+  id      Int    @id @default(autoincrement())
+  name    String
+  email   String @unique
+
+  loans   Loan[]
+}
+
+model Book {
+  id        Int    @id @default(autoincrement())
+  title     String
+  author    String
+  quantity  Int
+
+  loans     Loan[]
+}
+
+model Loan {
+  id          Int       @id @default(autoincrement())
+  userId      Int
+  bookId      Int
+
+  loanDate    DateTime  @default(now())
+  dueDate     DateTime
+  returnDate  DateTime?
+
+  user        User @relation(fields: [userId], references: [id])
+  book        Book @relation(fields: [bookId], references: [id])
+}

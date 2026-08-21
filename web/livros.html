@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Livros - Biblioteca</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <aside class="sidebar">
+      <div class="logo">Biblioteca</div>
+
+      <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="livros.html" class="ativo">Livros</a>
+        <a href="usuarios.html">Usuários</a>
+        <a href="emprestimos.html">Empréstimos</a>
+      </nav>
+
+    </aside>
+
+    <main class="conteudo">
+      <header class="topbar">
+        <div>
+          <h1>Livros</h1>
+          <p>Gerencie o acervo da biblioteca</p>
+        </div>
+
+        <div class="perfil">
+          <div class="avatar">A</div>
+
+          <div>
+            <strong>Administrador</strong>
+            <small>Bibliotecário</small>
+          </div>
+        </div>
+      </header>
+
+      <section class="cards-dashboard">
+        <div class="dashboard-card">
+          <div class="card-icon azul">
+            <span>LV</span>
+          </div>
+
+          <div>
+            <span>Total de livros</span>
+            <strong id="totalLivros">0</strong>
+          </div>
+        </div>
+
+        <div class="dashboard-card">
+          <div class="card-icon verde">
+            <span>OK</span>
+          </div>
+
+          <div>
+            <span>Livros disponíveis</span>
+            <strong id="livrosDisponiveis">0</strong>
+          </div>
+        </div>
+
+        <div class="dashboard-card">
+          <div class="card-icon amarelo">
+            <span>ES</span>
+          </div>
+
+          <div>
+            <span>Total em estoque</span>
+            <strong id="totalEstoque">0</strong>
+          </div>
+        </div>
+
+        <div class="dashboard-card">
+          <div class="card-icon vermelho">
+            <span>SE</span>
+          </div>
+
+          <div>
+            <span>Sem estoque</span>
+            <strong id="semEstoque">0</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="formulario">
+        <div class="painel-header">
+          <div>
+            <h2>Cadastrar livro</h2>
+            <p>Adicione um novo livro ao acervo</p>
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div>
+            <label for="titulo"> Título </label>
+
+            <input type="text" id="titulo" placeholder="Digite o título" />
+          </div>
+
+          <div>
+            <label for="autor"> Autor </label>
+
+            <input type="text" id="autor" placeholder="Digite o autor" />
+          </div>
+
+          <div>
+            <label for="quantidade"> Quantidade </label>
+
+            <input type="number" id="quantidade" min="0" placeholder="0" />
+          </div>
+        </div>
+
+        <button id="btnCadastrar">Cadastrar livro</button>
+
+        <div id="erro" class="erro"></div>
+
+        <div id="sucesso" class="sucesso"></div>
+      </section>
+
+      <section class="painel">
+        <div class="painel-header">
+          <div>
+            <h2>Acervo</h2>
+            <p>Livros cadastrados no sistema</p>
+          </div>
+
+          <button id="btnAtualizar" class="btn-secundario">Atualizar</button>
+        </div>
+
+        <div class="filtros">
+          <input
+            type="text"
+            id="pesquisa"
+            placeholder="Pesquisar por título ou autor..."
+          />
+
+          <select id="filtroEstoque">
+            <option value="todos">Todos os livros</option>
+
+            <option value="disponivel">Disponíveis</option>
+
+            <option value="baixo">Estoque baixo</option>
+
+            <option value="indisponivel">Sem estoque</option>
+          </select>
+        </div>
+
+        <div class="tabela-container">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Título</th>
+                <th>Autor</th>
+                <th>Estoque</th>
+                <th>Status</th>
+                <th>Ações</th>
+              </tr>
+            </thead>
+
+            <tbody id="listaLivros">
+              <tr>
+                <td colspan="6">Carregando livros...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="livros.js"></script>
+  </body>
+</html>

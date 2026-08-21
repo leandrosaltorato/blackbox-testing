@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - Biblioteca</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <aside class="sidebar">
+      <div class="logo"><span>Biblioteca</span></div>
+
+      <nav>
+        <a href="index.html" class="ativo">Dashboard</a>
+        <a href="livros.html">Livros</a>
+        <a href="usuarios.html">Usuários</a>
+        <a href="emprestimos.html"> Empréstimos</a>
+      </nav>
+
+    </aside>
+
+    <main class="conteudo">
+      <header class="topbar">
+        <div>
+          <h1>Dashboard</h1>
+          <p>Visão geral da biblioteca</p>
+        </div>
+
+        <div class="perfil">
+          <div class="avatar">A</div>
+
+          <div>
+            <strong>Administrador</strong>
+            <small>Bibliotecário</small>
+          </div>
+        </div>
+      </header>
+
+      <section class="cards-dashboard">
+        <div class="dashboard-card">
+          <div class="card-icon azul"></div>
+
+          <div>
+            <span>Total de livros</span>
+            <strong id="totalLivros">0</strong>
+          </div>
+        </div>
+
+        <div class="dashboard-card">
+          <div class="card-icon verde"></div>
+
+          <div>
+            <span>Usuários</span>
+            <strong id="totalUsuarios">0</strong>
+          </div>
+        </div>
+
+        <div class="dashboard-card">
+          <div class="card-icon amarelo"></div>
+
+          <div>
+            <span>Empréstimos</span>
+            <strong id="totalEmprestimos">0</strong>
+          </div>
+        </div>
+
+        <div class="dashboard-card">
+          <div class="card-icon vermelho"></div>
+
+          <div>
+            <span>Livros indisponíveis</span>
+            <strong id="livrosIndisponiveis">0</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="dashboard-grid">
+        <div class="painel">
+          <div class="painel-header">
+            <div>
+              <h2>Livros recentes</h2>
+              <p>Livros cadastrados no sistema</p>
+            </div>
+
+            <a href="livros.html">Ver todos</a>
+          </div>
+
+          <div class="tabela-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Livro</th>
+                  <th>Autor</th>
+                  <th>Estoque</th>
+                </tr>
+              </thead>
+
+              <tbody id="livrosRecentes">
+                <tr>
+                  <td colspan="4">Carregando...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="painel">
+          <div class="painel-header">
+            <div>
+              <h2>Acesso rápido</h2>
+              <p>Principais operações</p>
+            </div>
+          </div>
+
+          <div class="atalhos">
+            <a href="livros.html" class="atalho">
+              <div>
+                <strong>Gerenciar livros</strong>
+                <small>Cadastrar e consultar livros</small>
+              </div>
+            </a>
+
+            <a href="usuarios.html" class="atalho">
+              <div>
+                <strong>Gerenciar usuários</strong>
+                <small>Cadastrar e consultar usuários</small>
+              </div>
+            </a>
+
+            <a href="emprestimos.html" class="atalho">
+              <div>
+                <strong>Novo empréstimo</strong>
+                <small>Registrar um empréstimo</small>
+              </div>
+            </a>
+
+            <a href="emprestimos.html" class="atalho">
+              <span>↩</span>
+              <div>
+                <strong>Devoluções</strong>
+                <small>Gerenciar devoluções</small>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="painel">
+        <div class="painel-header">
+          <div>
+            <h2>Resumo do sistema</h2>
+            <p>Informações atualizadas da biblioteca</p>
+          </div>
+
+          <button id="btnAtualizar" class="btn-secundario">↻ Atualizar</button>
+        </div>
+
+        <div class="status-sistema">
+          <div class="status-item">
+            <span class="status-online"></span>
+            <div>
+              <strong>Servidor</strong>
+              <small id="statusServidor">Verificando...</small>
+            </div>
+          </div>
+
+          <div class="status-item">
+            <span class="status-online"></span>
+            <div>
+              <strong>Banco de dados</strong>
+              <small>Conectado</small>
+            </div>
+          </div>
+
+          <div class="status-item">
+            <span class="status-online"></span>
+            <div>
+              <strong>Sistema</strong>
+              <small>Operacional</small>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
